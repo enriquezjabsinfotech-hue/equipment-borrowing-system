@@ -1,0 +1,570 @@
+
+
+               
+            </div>
+
+        </section>
+
+        <section class="auth-panel">
+
+            <div class="auth-box">
+
+                <p class="eyebrow">STUDENT PORTAL</p>
+
+                <h2 id="authTitle">Welcome back</h2>
+
+                <p class="sub" id="authSub">
+                    Sign in to continue to your dashboard.
+                </p>
+
+                <div class="tabs">
+                    <button id="loginTab" class="selected" type="button">
+                        Sign In
+                    </button>
+
+                    <button id="signupTab" type="button">
+                        Sign Up
+                    </button>
+                </div>
+
+                <form id="authForm">
+
+                    <div class="field" id="nameWrap" hidden>
+                        <label for="authName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="authName"
+                            placeholder="Enter your full name"
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="authEmail">Student Email</label>
+
+                        <input
+                            type="email"
+                            id="authEmail"
+                            placeholder="you@example.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="authPassword">Password</label>
+
+                        <input
+                            type="password"
+                            id="authPassword"
+                            placeholder="Enter your password"
+                            required
+                            minlength="4"
+                        >
+                    </div>
+
+                    <p class="hint" id="authHint">
+                        Demo mode: enter any email and password
+                        to preview the student dashboard.
+                    </p>
+
+                    <button class="primary wide" id="authSubmit" type="submit">
+                        Sign In <span>→</span>
+                    </button>
+
+                    <p class="switch-copy" id="switchCopy">
+                        New to the portal?
+                        <button type="button" id="switchButton">
+                            Create an account
+                        </button>
+                    </p>
+
+                </form>
+
+                <p class="legal">
+                    College of Computing Studies · Equipment Borrowing System
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+     <div class="app" id="appScreen" hidden>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="student">
+
+                <div class="avatar" id="sidebarAvatar">
+                    S
+                </div>
+
+                <div>
+                    <h3 id="greeting">Hello, Student</h3>
+                    <p>Student</p>
+                </div>
+
+            </div>
+
+            <nav>
+
+                <button class="nav active" data-page="dashboard">
+                    <span class="nav-icon">▦</span>
+                    Dashboard
+                </button>
+
+                <button class="nav" data-page="borrow">
+                    <span class="nav-icon">♧</span>
+                    Borrow Equipment
+                </button>
+
+                <button class="nav" data-page="equipment">
+                    <span class="nav-icon">▤</span>
+                    Equipment List
+                </button>
+
+                <button class="nav" data-page="requests">
+                    <span class="nav-icon">▧</span>
+                    My Request
+                </button>
+
+                <button class="nav" data-page="profile">
+                    <span class="nav-icon">♙</span>
+                    Profile
+                </button>
+
+            </nav>
+
+            <div class="tagline">
+                <i></i>
+
+                <p>
+                    EQUIP TODAY,<br>
+                    EXECUTE FLAWLESSLY
+                </p>
+            </div>
+
+            <button class="signout" id="signOut">
+                ↪ &nbsp; Sign Out
+            </button>
+
+        </aside>
+
+
+         <main class="main">
+
+            <!-- HEADER -->
+            <header class="header">
+
+                <div class="header-brand">
+
+                    <p class="welcome">WELCOME TO</p>
+
+                    <div class="college">
+
+                        <span class="college-c">C</span>
+
+                        <div>
+                            <h1>OLLEGE OF</h1>
+                            <h2>COMPUTING STUDIES</h2>
+
+                            <p>Borrowing Equipment System</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <label class="search">
+
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+
+                    <input
+                        id="search"
+                        type="search"
+                        placeholder="Search equipment..."
+                        aria-label="Search equipment"
+                    >
+
+                    <button id="clearSearch" type="button">
+                        ×
+                    </button>
+
+                </label>
+
+          </header>
+
+              <div class="divider"></div>
+
+                <section class="page active" id="dashboardPage">
+
+                <div class="stats">
+
+                    <button class="stat" data-page="equipment">
+
+                        <span class="stat-icon blue">⬡</span>
+
+                        <span>
+                            <small>TOTAL EQUIPMENT</small>
+                            <strong id="total">5</strong>
+                            <em>Registered items</em>
+                        </span>
+
+                    </button>
+
+
+                    <button class="stat" data-page="requests">
+
+                        <span class="stat-icon tan">◷</span>
+
+                        <span>
+                            <small>CURRENTLY BORROWED</small>
+                            <strong id="borrowed">0</strong>
+                            <em>Items in use</em>
+                        </span>
+
+                    </button>
+
+
+                    <button class="stat" data-page="requests">
+
+                        <span class="stat-icon brown">ⓘ</span>
+
+                        <span>
+                            <small>PENDING REQUESTS</small>
+                            <strong id="pending">0</strong>
+                            <em>Awaiting approval</em>
+                        </span>
+
+                    </button>
+
+
+                    <button class="stat" data-page="requests">
+
+                        <span class="stat-icon red">⚠</span>
+
+                        <span>
+                            <small>OVERDUE ITEMS</small>
+                            <strong id="overdue">0</strong>
+                            <em>Past due date</em>
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <div class="dashboard-lower">
+
+                    <article class="welcome-card">
+
+                        <span class="eyebrow">STUDENT DASHBOARD</span>
+
+                        <h3>
+                            Your equipment,<br>
+                            all in one place.
+                        </h3>
+
+                        <p>
+                            Browse available items and send a request
+                            when you need equipment for class or
+                            school activities.
+                        </p>
+
+                        <button class="primary" data-page="borrow">
+                            Borrow Equipment <span>→</span>
+                        </button>
+
+                    </article>
+
+
+                    <article class="guide-card">
+
+                        <h3>Quick Guide</h3>
+
+                        <p class="sub">
+                            How to borrow an item
+                        </p>
+
+                        <div class="guide">
+                            <b>01</b>
+
+                            <div>
+                                <strong>Choose Equipment</strong>
+                                <p>Check the equipment list.</p>
+                            </div>
+                        </div>
+
+                        <div class="guide">
+                            <b>02</b>
+
+                            <div>
+                                <strong>Send a Request</strong>
+                                <p>Enter your dates and purpose.</p>
+                            </div>
+                        </div>
+
+                        <div class="guide">
+                            <b>03</b>
+
+                            <div>
+                                <strong>Check Your Status</strong>
+                                <p>Track your request in My Request.</p>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <section class="page" id="borrowPage">
+
+                <div class="page-title">
+                    <p class="eyebrow">EQUIPMENT SERVICES</p>
+
+                    <h2>Borrow Equipment</h2>
+
+                    <p>
+                        Choose an available item and submit your
+                        borrowing request.
+                    </p>
+                </div>
+
+                <div class="equipment-grid" id="borrowGrid"></div>
+
+            </section>
+
+
+            <section class="page" id="equipmentPage">
+
+                <div class="page-title">
+                    <p class="eyebrow">INVENTORY</p>
+
+                    <h2>Equipment List</h2>
+
+                    <p>
+                        View equipment registered in the system.
+                    </p>
+                </div>
+
+                <div class="equipment-grid" id="equipmentGrid"></div>
+
+            </section>
+
+
+            <section class="page" id="requestsPage">
+
+                <div class="page-title">
+                    <p class="eyebrow">BORROWING RECORDS</p>
+
+                    <h2>My Request</h2>
+
+                    <p>
+                        View the status of your borrowing requests.
+                    </p>
+                </div>
+
+
+                <div class="request-summary">
+
+                    <div>
+                        All Requests
+                        <strong id="allCount">0</strong>
+                    </div>
+
+                    <div>
+                        Pending
+                        <strong id="pendingCount">0</strong>
+                    </div>
+
+                    <div>
+                        Approved
+                        <strong id="approvedCount">0</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Equipment</th>
+                                <th>Date Requested</th>
+                                <th>Return Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="requestRows"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <section class="page" id="profilePage">
+
+                <div class="page-title">
+                    <p class="eyebrow">ACCOUNT SETTINGS</p>
+
+                    <h2>My Profile</h2>
+
+                    <p>
+                        Manage your student information.
+                    </p>
+                </div>
+
+
+                <div class="profile-card">
+
+                    <div class="big-avatar" id="profileAvatar">
+                        S
+                    </div>
+
+                    <h3 id="profileDisplay">Student</h3>
+
+                    <p class="sub">Student Account</p>
+
+
+                    <form id="profileForm">
+
+                        <div class="field">
+                            <label for="fullName">Full Name</label>
+
+                            <input
+                                id="fullName"
+                                type="text"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="studentNumber">Student Number</label>
+
+                            <input
+                                id="studentNumber"
+                                type="text"
+                                placeholder="Enter student number"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="studentEmail">Email Address</label>
+
+                            <input
+                                id="studentEmail"
+                                type="email"
+                                placeholder="Enter email"
+                            >
+                        </div>
+
+                        <button class="primary" type="submit">
+                            Save Changes
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <footer class="footer">
+                <span>Equipment Borrowing System</span>
+                <span>College of Computing Studies</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+   
+    <div class="modal-backdrop" id="modal">
+
+        <div class="modal">
+
+            <button
+                class="close"
+                id="closeModal"
+                type="button"
+                aria-label="Close"
+            >
+                ×
+            </button>
+
+            <span class="stat-icon blue modal-icon">↗</span>
+
+            <p class="eyebrow">BORROWING REQUEST</p>
+
+            <h2>Request Equipment</h2>
+
+            <p class="sub modal-sub">
+                Fill in the details to submit your borrowing request.
+            </p>
+
+
+            <form id="borrowForm">
+
+                <div class="field">
+                    <label for="selectedItem">Equipment</label>
+
+                    <input id="selectedItem" readonly>
+                </div>
+
+                <div class="field">
+                    <label for="borrowDate">Borrow Date</label>
+
+                    <input id="borrowDate" type="date" required>
+                </div>
+
+                <div class="field">
+                    <label for="returnDate">Expected Return Date</label>
+
+                    <input id="returnDate" type="date" required>
+                </div>
+
+                <div class="field">
+                    <label for="purpose">Purpose</label>
+
+                    <textarea
+                        id="purpose"
+                        rows="3"
+                        placeholder="Why do you need this equipment?"
+                        required
+                    ></textarea>
+                </div>
+
+                <button class="primary wide" type="submit">
+                    Submit Request <span>→</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+   
+<script src="tiamson.js"></script>
+</body>
+</html>
