@@ -16,10 +16,18 @@
 }
 
 body {
+    width: 100%;
+    min-width: 0;
     min-height: 100vh;
-    background: #f1f2f6;
+    background: #080735;
     color: #ffffff;
     font-family: 'Inter', Arial, sans-serif;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    background: #080735;
 }
 
 button,
@@ -335,13 +343,14 @@ textarea:focus-visible {
 ========================= */
 
 .app {
-    width: min(1450px, calc(100% - 60px));
+    width: 100%;
+    height: 100vh;
     min-height: 680px;
-   
     display: flex;
     overflow: hidden;
+    margin: 0;
     background: #080735;
-    box-shadow: 0 15px 45px #100e401f;
+    box-shadow: none;
 }
 
 /* SIDEBAR */
@@ -526,10 +535,12 @@ textarea:focus-visible {
     position: relative;
     flex: 1;
     min-width: 0;
+    min-height: 0;
     padding: 31px 22px 22px;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     background:
         radial-gradient(
             ellipse at 90% 0%,
@@ -1310,8 +1321,9 @@ td {
 
 @media (max-width: 900px) {
     .app {
-        width: calc(100% - 30px);
-        margin: 15px auto;
+        width: 100%;
+        height: 100vh;
+        margin: 0;
     }
 
     .sidebar {
@@ -1408,6 +1420,7 @@ td {
 
     .app {
         width: 100%;
+        height: auto;
         min-height: 100vh;
         margin: 0;
         flex-direction: column;
